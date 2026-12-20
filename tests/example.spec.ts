@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 test('Submit the form and verify the output', async ({ page }) => {
   // Navigate to the demoqa website
-  await page.goto('https://demoqa.com/');
+  await page.goto('');
 
   // Verify the hero element visibility
   const heroElement = page.locator('//img[@class="banner-image"]');
@@ -57,7 +57,7 @@ test('Submit the form and verify the output', async ({ page }) => {
 
 test('Add a record and verify it in the table', async ({ page }) => {
   // Navigate to the demoqa website
-  await page.goto('https://demoqa.com/');
+  await page.goto('');
 
   // Verify the hero element visibility
   const heroElement = page.locator('//img[@class="banner-image"]');
